@@ -1,0 +1,24 @@
+<%- include ('partials/header.ejs') %>
+
+<section class="header">
+    <h1>IP Tracker</h1>
+    <p>Track your IP Adress and get the location</p>
+<form action="/address" method="POST">
+    <input type="text" name="IP_Adress" placeholder="Enter the IP Adress">
+    <button type="submit">Track</button> 
+</form>
+</section>
+
+<secton class="response">
+<h2>Here there are:</h2>
+    <ul>
+    <li>IP: <%= data.query %></li>
+    <li>Country: <%= data.country %></li>
+    <li>Region: <%= data.regionName %></li>
+    <li>City: <%= data.city %></li>
+    <li>Zip: <%= data.zip %></li>
+    <li>Timezone: <%= data.timezone %></li>
+</ul>
+</secton>
+
+<%- include ('partials/footer.ejs') %>
